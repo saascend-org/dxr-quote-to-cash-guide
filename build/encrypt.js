@@ -22,7 +22,7 @@ const ITER = 600000;
 
 const T = {
   title: "Quote to Cash guide",
-  sub: "How a signed deal becomes delivered work, an invoice and cash across Salesforce, Alga PSA and Business Central. Enter the access password to continue.",
+  sub: "How a signed deal becomes delivered work, an invoice and cash across Salesforce, DXR Platform and Business Central. Enter the access password to continue.",
   foot: "Do not forward this link or the password.",
 };
 const ROOT = path.join(__dirname, "..");
