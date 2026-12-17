@@ -1,0 +1,4 @@
+# Plaintext sources - never commit them. Only the encrypted gate (index.html) is published.
+build/index.plain.html
+*.bak
+.DS_Store
